@@ -18,6 +18,11 @@ Its README records the [cache performance progression](rt68ice/cachestat/README.
 including the single-entry posted-write buffer's 5.97% CoreMark gain and the
 legacy write RAM-wait counter limitation.
 
+## MIDI OUT testing
+
+[MIDITEST.TOS](rt68ice/miditest/README.md) tests BIOS MIDI output and XBIOS
+`Midiws()` with MT32-pi / General MIDI tones, scales, percussion and panic.
+
 ## libcmini
 For small footprint install [libcmini](https://github.com/freemint/libcmini):
 * download latest release, e.g. [libcmini-0.54.tar.gz](https://github.com/freemint/libcmini/releases/download/v0.54/libcmini-0.54.tar.gz)
