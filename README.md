@@ -23,6 +23,12 @@ legacy write RAM-wait counter limitation.
 [MIDITEST.TOS](rt68ice/miditest/README.md) tests BIOS MIDI output and XBIOS
 `Midiws()` with MT32-pi / General MIDI tones, scales, percussion and panic.
 
+## MIDI IN testing
+
+[MIDIIN.TOS](rt68ice/midiin/README.md) displays raw MIDI input through BIOS
+`Bconstat(3)` / `Bconin(3)`, with a received-byte count and keyboard exit.
+RT68ICE needs the level-2 MIDI IRQ FPGA routing and the EmuTOS MIDI IN driver.
+
 ## libcmini
 For small footprint install [libcmini](https://github.com/freemint/libcmini):
 * download latest release, e.g. [libcmini-0.54.tar.gz](https://github.com/freemint/libcmini/releases/download/v0.54/libcmini-0.54.tar.gz)
