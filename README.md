@@ -29,6 +29,12 @@ legacy write RAM-wait counter limitation.
 `Bconstat(3)` / `Bconin(3)`, with a received-byte count and keyboard exit.
 RT68ICE needs the level-2 MIDI IRQ FPGA routing and the EmuTOS MIDI IN driver.
 
+## MIDI keyboard to PSG
+
+[MIDIPSG.PRG](rt68ice/midipsg/README.md) is a GEM application that plays MIDI
+IN notes on the YM2149 through BIOS MIDI and XBIOS sound services, with three
+voices, sustain and a panic control. Build-tested; board validation is pending.
+
 ## libcmini
 For small footprint install [libcmini](https://github.com/freemint/libcmini):
 * download latest release, e.g. [libcmini-0.54.tar.gz](https://github.com/freemint/libcmini/releases/download/v0.54/libcmini-0.54.tar.gz)
